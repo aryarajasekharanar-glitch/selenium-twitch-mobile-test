@@ -54,7 +54,7 @@ A Selenium/WebdriverIO-based test framework that automates the following user fl
 
 ```bash
 
-git clone <this-repo-url>
+git clone https://github.com/aryarajasekharanar-glitch/selenium-twitch-mobile-test.git
 
 cd selenium-twitch-mobile-test
 
